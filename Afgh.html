@@ -1,0 +1,215 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Rakkas&display=swap"
+      rel="stylesheet"/>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"/>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <title>News View</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="#">خبرنما</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">تازه‌ترین‌ها</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle active"
+                href="#"
+                id="afghanDropdown"
+                role="button"
+                aria-expanded="false"
+                >خبرهای افغانستان</a
+              >
+              <ul
+                class="dropdown-menu fade-down"
+                aria-labelledby="afghanDropdown"
+              >
+              <li><a class="dropdown-item" href="#Afgnews_political"> سیاسی </a></li>
+              <li><a class="dropdown-item" href="#Afgnews_social"> اجتماعی </a></li>
+              <li><a class="dropdown-item" href="#Afgnews_economic"> اقتصادی </a></li>
+              <li><a class="dropdown-item" href="#Afgnews_cultural"> فرهنگی </a></li>
+              <li><a class="dropdown-item" href="#Afgnews_sport"> ورزشی </a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="world.html"
+                id="worldDropdown"
+                role="button"
+                aria-expanded="false"
+                >خبرهای جهان</a
+              >
+              <ul
+                class="dropdown-menu fade-down"
+                aria-labelledby="worldDropdown"
+              >
+              <li><a class="dropdown-item" href="world.html#worldnews_political"> سیاسی </a></li>
+              <li><a class="dropdown-item" href="world.html#worldnews_social"> اجتماعی </a></li>
+              <li><a class="dropdown-item" href="world.html#worldnews_economic"> اقتصادی </a></li>
+              <li><a class="dropdown-item" href="world.html#worldnews_cultural"> فرهنگی </a></li>
+              <li><a class="dropdown-item" href="world.html#worldnews_sport"> ورزشی </a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="bottom-navbar">
+        <div class="text-rotator">
+          <span class="typing"></span>
+        </div>
+        <div class="leftNav">
+        <div class="search-box">
+          <button onclick="searchText()">&#128269;</button>
+          <input type="text" id="searchInput" placeholder="جستجو..." />
+        </div>
+        <div>
+          <button id="logoutBtn" class="logout">خروج</button>
+        </div>
+      </div>
+      </div>
+    </nav>
+    <main>
+      <div class="title">
+        <h1>اخبار مهم افغانستان</h1>
+        <h3 id="clock" class="clock"></h3>
+      </div>
+
+      <!-- سیاسی -->
+      <section id="Afgnews_political" class="news_sections">
+        <h2 class="heads">اخبار سیاسی افغانستان</h2>
+        <div id="Afgnews_container" class="news_containers"></div>
+      </section>
+
+      <!-- اجتماعی -->
+      <section id="Afgnews_social" class="news_sections">
+        <h2 class="heads">اخبار اجتماعی افغانستان</h2>
+        <div id="Afgnews_container_social" class="news_containers"></div>
+      </section>
+
+      <!-- اقتصادی -->
+      <section id="Afgnews_economic" class="news_sections">
+        <h2 class="heads">اخبار اقتصادی افغانستان</h2>
+        <div id="Afgnews_container_economic" class="news_containers"></div>
+      </section>
+
+      <!-- فرهنگی -->
+      <section id="Afgnews_cultural" class="news_sections">
+        <h2 class="heads">اخبار فرهنگی افغانستان</h2>
+        <div id="Afgnews_container_cultural" class="news_containers"></div>
+      </section>
+
+      <!-- ورزشی -->
+      <section id="Afgnews_sport" class="news_sections">
+        <h2 class="heads">اخبار ورزشی افغانستان</h2>
+        <div id="Afgnews_container_sport" class="news_containers"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+
+         <!-- بخش تازه‌ترین‌ها -->
+    <div class="footer-column">
+      <h3> <a href="contect.html">ارتباط با ما </a> </h3>
+      <h4> <a href="index.html"> تازه‌ترین‌ها</a></h4>
+    </div>
+
+
+        <!-- بخش افغانستان -->
+        <div class="footer-column">
+          <h4><a href="#"> افغانستان </a></h4>
+          <ul>
+            <li><a href="#Afgnews_political">سیاسی</a></li>
+            <li><a href="#Afgnews_social">اجتماعی</a></li>
+            <li><a href="#Afgnews_economic">اقتصادی</a></li>
+            <li><a href="#Afgnews_cultural">فرهنگی</a></li>
+                <li><a href="#Afgnews_sport"> ورزشی </a></li>
+          </ul>
+        </div>
+
+        <!-- بخش جهان -->
+        <div class="footer-column">
+          <h4> <a href="world.html"> جهان </a></h4>
+          <ul>
+            <li><a href="world.html#worldnews_political">سیاسی</a></li>
+            <li><a href="world.html#worldnews_social">اجتماعی</a></li>
+            <li><a href="world.html#worldnews_economic">اقتصادی</a></li>
+            <li><a href="world.html#worldnews_cultural">فرهنگی</a></li>
+            <li><a href="world.html#worldnews_sport"> ورزشی </a></li>
+          </ul>
+        </div>
+
+        <!-- بخش اجتماعی -->
+        <div class="footer-column">
+          <h4>ما را در صحفات اجتماعی دنبال کنید</h4>
+            <div class="social-icons">
+              <ul>
+                <li>
+                  <a href="#" target="_blank"
+                    ><i class="fab fa-facebook-f"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                </li>
+                <li>
+                  <a href="#" target="_blank"
+                    ><i class="fab fa-linkedin-in"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="#" target="_blank"
+                    ><i class="fab fa-telegram-plane"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="#" target="_blank"
+                    ><i class="fab fa-instagram"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2025 خبرنما. همه حقوق مطلق به این پایگاه خبری است.
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/afghan.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>
